@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8080:8000"
+
+  nginx_demo:
+    image: nginx:alpine
+    ports:
+      - "8081:80"
